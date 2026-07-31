@@ -1,0 +1,21 @@
+{
+  "sectionLabel": "05 · Education",
+  "sectionTitle": "Education",
+  "tileLabel": "Education",
+  "certsLabel": "Certifications",
+  "schools": [
+    {
+      "degree": "B.S. Computer Science",
+      "institution": "Carnegie Mellon University",
+      "detail": "Computer Science, HCI minor · GPA 3.8",
+      "period": "2013 - 2017"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Solutions Architect Associate",
+      "issuer": "AWS",
+      "year": "2023"
+    }
+  ]
+}

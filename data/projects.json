@@ -1,0 +1,77 @@
+{
+  "sectionLabel": "03 · Projects",
+  "sectionTitle": "Selected work",
+  "featuredLabel": "Featured project",
+  "projects": [
+    {
+      "name": "quiver",
+      "label": "Rust · WASM",
+      "description": "Open-source query profiler for Postgres that renders plans as interactive flame charts. 3.4k GitHub stars, used at 40+ companies.",
+      "stack": [
+        "Rust",
+        "WASM",
+        "D3"
+      ],
+      "featured": true,
+      "links": [
+        {
+          "label": "Visit",
+          "url": "https://quiver.dev"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mayaokonkwo/quiver"
+        }
+      ]
+    },
+    {
+      "name": "tidepool",
+      "label": "TypeScript · CRDTs",
+      "description": "Local-first habit tracker with end-to-end encrypted sync. Featured in the App Defaults directory.",
+      "stack": [
+        "TypeScript",
+        "CRDTs",
+        "SQLite"
+      ],
+      "featured": false,
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mayaokonkwo/tidepool"
+        }
+      ]
+    },
+    {
+      "name": "signal-lost",
+      "label": "p5.js · Processing",
+      "description": "Generative-art homage to dead radio stations; plotted on a pen plotter and exhibited at Gray Area SF.",
+      "stack": [
+        "p5.js",
+        "Processing"
+      ],
+      "featured": false,
+      "links": [
+        {
+          "label": "Visit",
+          "url": "https://signal-lost.art"
+        }
+      ]
+    },
+    {
+      "name": "checkout-perf-playbook",
+      "label": "Writing · Performance",
+      "description": "A practical guide to sub-second checkout flows, drawn from the Loomwork rebuild. 18k readers.",
+      "stack": [
+        "Writing",
+        "Performance"
+      ],
+      "featured": false,
+      "links": [
+        {
+          "label": "Visit",
+          "url": "https://okonkwo.dev/checkout-playbook"
+        }
+      ]
+    }
+  ]
+}

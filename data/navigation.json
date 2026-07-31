@@ -1,0 +1,32 @@
+{
+  "brand": {
+    "name": "Maya Okonkwo",
+    "monogram": "MO"
+  },
+  "menuItems": [
+    {
+      "text": "About",
+      "href": "#about"
+    },
+    {
+      "text": "Experience",
+      "href": "#experience"
+    },
+    {
+      "text": "Projects",
+      "href": "#projects"
+    },
+    {
+      "text": "Skills",
+      "href": "#skills"
+    },
+    {
+      "text": "Education",
+      "href": "#education"
+    },
+    {
+      "text": "Contact",
+      "href": "#contact"
+    }
+  ]
+}

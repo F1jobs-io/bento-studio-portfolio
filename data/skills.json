@@ -1,0 +1,55 @@
+{
+  "sectionLabel": "04 · Skills",
+  "sectionTitle": "Toolkit",
+  "tileLabel": "Toolkit",
+  "topSkills": [
+    "TypeScript",
+    "Python",
+    "SQL",
+    "Rust",
+    "React",
+    "Node.js",
+    "Next.js",
+    "Tailwind"
+  ],
+  "moreCount": 9,
+  "groups": [
+    {
+      "name": "Languages",
+      "skills": [
+        "TypeScript",
+        "Python",
+        "SQL",
+        "Rust"
+      ]
+    },
+    {
+      "name": "Frameworks & Libraries",
+      "skills": [
+        "React",
+        "Node.js",
+        "Next.js",
+        "Tailwind"
+      ]
+    },
+    {
+      "name": "Tools & Platforms",
+      "skills": [
+        "Postgres",
+        "Redis",
+        "AWS",
+        "Terraform",
+        "Figma"
+      ]
+    },
+    {
+      "name": "Practices",
+      "skills": [
+        "System design",
+        "Performance profiling",
+        "Experiment design",
+        "CRDTs"
+      ]
+    }
+  ]
+}

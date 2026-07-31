@@ -1,0 +1,29 @@
+{
+  "sectionLabel": "06 · Contact",
+  "sectionTitle": "Let's build something",
+  "subtitle": "Have a project in mind, a role to fill, or a question about the work? My inbox is open.",
+  "email": "maya@okonkwo.dev",
+  "phone": "+1 415 555 0164",
+  "location": "San Francisco, CA",
+  "availability": "Open to new work",
+  "barText": "Maya Okonkwo · maya@okonkwo.dev",
+  "ctaText": "Say hello",
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/mayaokonkwo"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://linkedin.com/in/mayaokonkwo"
+    },
+    {
+      "platform": "Email",
+      "url": "mailto:maya@okonkwo.dev"
+    },
+    {
+      "platform": "Website",
+      "url": "https://okonkwo.dev"
+    }
+  ]
+}
